@@ -1,6 +1,6 @@
 ---
 name: github
-description: GitHub に関するガイドライン。GitHub にアクセスする際は必ず使う。
+description: GitHub アクセスガイドライン。GitHub にアクセスする際は必ず使う。
 ---
 
 # GitHub

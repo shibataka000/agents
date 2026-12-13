@@ -1,6 +1,6 @@
 ---
 name: aws
-description: AWS に関するガイドライン。AWS にアクセスする際は必ず使う。
+description: AWS アクセスガイドライン。AWS にアクセスする際は必ず使う。
 ---
 
 # Amazon Web Services
