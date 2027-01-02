@@ -1,0 +1,17 @@
+{
+    "version": 1,
+    "hooks": {
+        "Notification": [
+            {
+                "type": "command",
+                "bash": "agent-notify copilot"
+            }
+        ],
+        "Stop": [
+            {
+                "type": "command",
+                "bash": "agent-notify copilot"
+            }
+        ]
+    }
+}

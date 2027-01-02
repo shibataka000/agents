@@ -1,0 +1,24 @@
+{
+    "hooks": {
+        "PermissionRequest": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "agent-notify codex"
+                    }
+                ]
+            }
+        ],
+        "Stop": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "agent-notify codex"
+                    }
+                ]
+            }
+        ]
+    }
+}
